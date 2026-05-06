@@ -1,0 +1,14 @@
+package_rename_config:
+  android:
+    app_name: "Mi tienda"
+    package_name: "com.eela.tienda"
+    override_old_package: "com.example.tienda"
+    lang: "kotlin"
+  
+  ios:
+    app_name: "Mi tienda"
+    bundle_name: "Mi tienda"
+    package_name: "com.eela.tienda"
+  
+  web:
+    app_name: "Mi tienda"

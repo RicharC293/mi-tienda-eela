@@ -83,7 +83,7 @@ class MapScreenState extends State<MapScreen> {
 
               final city = response.results?.firstOrNull?.addressComponents
                   ?.firstWhere((value) {
-                    return value.types?.contains("locality") ?? false;
+                    return value.types?.contains("administrative_area_level_2") ?? false;
                   });
 
               // Provincia
